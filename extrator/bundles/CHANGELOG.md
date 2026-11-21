@@ -1,5 +1,16 @@
 # Bundle changelog
 
+## 2026-11-21T14:05:52.000Z — `index-B3FIQvza.js`
+
+- Bundle URL: `https://toonlivre.net/assets/index-B3FIQvza.js`
+- Saved folder: `bundle_v1795269952_index-B3FIQvza_js`
+- SHA-256: `28d60f25203a3cbf70ae8ef0a23cb9a8f712081ee78e46f2a0415ea97c38207e`
+- Bytes: `607154`
+- Previous bundle: `bundle_v1794214834_index-gYXv-VSj_js`.
+- Hash changed: yes.
+- File name changed: yes.
+- Signature mode: no static rules recognized; inspect `analysis.json` for dynamic logic.
+- Site notes: fill this section after reviewing the downloaded bundle.
 ## 2026-11-09T09:00:34.000Z — `index-gYXv-VSj.js`
 
 - Bundle URL: `https://toonlivre.net/assets/index-gYXv-VSj.js`
