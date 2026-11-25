@@ -1,5 +1,16 @@
 # Bundle changelog
 
+## 2026-11-25T22:55:52.000Z — `index-mJg_IX3x.js`
+
+- Bundle URL: `https://toonlivre.net/assets/index-mJg_IX3x.js`
+- Saved folder: `bundle_v1795647352_index-mJg_IX3x_js`
+- SHA-256: `fac04b4b426f26b6cc264908b5936d17bc57df5b8d692cc478f07845bc323a10`
+- Bytes: `607677`
+- Previous bundle: `bundle_v1795576799_index-8I5zh5DN_js`.
+- Hash changed: yes.
+- File name changed: yes.
+- Signature mode: no static rules recognized; inspect `analysis.json` for dynamic logic.
+- Site notes: fill this section after reviewing the downloaded bundle.
 ## 2026-11-25T03:19:59.000Z — `index-8I5zh5DN.js`
 
 - Bundle URL: `https://toonlivre.net/assets/index-8I5zh5DN.js`
