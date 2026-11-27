@@ -1,5 +1,16 @@
 # Bundle changelog
 
+## 2026-11-27T17:11:00.000Z — `index-CBM3dpHo.js`
+
+- Bundle URL: `https://toonlivre.net/assets/index-CBM3dpHo.js`
+- Saved folder: `bundle_v1795799460_index-CBM3dpHo_js`
+- SHA-256: `3f281ab173bb0cb4f53c53636dcda4d0f829ccac86601746819f184562a526f8`
+- Bytes: `622932`
+- Previous bundle: `bundle_v1795735691_index-i3IK-tDZ_js`.
+- Hash changed: yes.
+- File name changed: yes.
+- Signature mode: no static rules recognized; inspect `analysis.json` for dynamic logic.
+- Site notes: fill this section after reviewing the downloaded bundle.
 ## 2026-11-26T23:28:11.000Z — `index-i3IK-tDZ.js`
 
 - Bundle URL: `https://toonlivre.net/assets/index-i3IK-tDZ.js`
