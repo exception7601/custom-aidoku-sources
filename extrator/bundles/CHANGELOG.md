@@ -1,5 +1,16 @@
 # Bundle changelog
 
+## 2026-11-28T17:20:21.000Z — `index-BoNyWTiq.js`
+
+- Bundle URL: `https://toonlivre.net/assets/index-BoNyWTiq.js`
+- Saved folder: `bundle_v1795886421_index-BoNyWTiq_js`
+- SHA-256: `0b1ef2ac8df892dc068611721d04018086187163c2677f90383439ca50c30339`
+- Bytes: `629441`
+- Previous bundle: `bundle_v1795855682_index-IYfBG77j_js`.
+- Hash changed: yes.
+- File name changed: yes.
+- Signature mode: no static rules recognized; inspect `analysis.json` for dynamic logic.
+- Site notes: fill this section after reviewing the downloaded bundle.
 ## 2026-11-28T08:48:02.000Z — `index-IYfBG77j.js`
 
 - Bundle URL: `https://toonlivre.net/assets/index-IYfBG77j.js`
