@@ -1,5 +1,16 @@
 # Bundle changelog
 
+## 2026-11-28T08:48:02.000Z — `index-IYfBG77j.js`
+
+- Bundle URL: `https://toonlivre.net/assets/index-IYfBG77j.js`
+- Saved folder: `bundle_v1795855682_index-IYfBG77j_js`
+- SHA-256: `93b247b2e90c955dd4d53523b15b658ca22df7a7d291751add7816d817fffcae`
+- Bytes: `623498`
+- Previous bundle: `bundle_v1795799460_index-CBM3dpHo_js`.
+- Hash changed: yes.
+- File name changed: yes.
+- Signature mode: no static rules recognized; inspect `analysis.json` for dynamic logic.
+- Site notes: fill this section after reviewing the downloaded bundle.
 ## 2026-11-27T17:11:00.000Z — `index-CBM3dpHo.js`
 
 - Bundle URL: `https://toonlivre.net/assets/index-CBM3dpHo.js`
