@@ -1,5 +1,16 @@
 # Bundle changelog
 
+## 2026-11-29T14:57:54.000Z — `index-TTLRekre.js`
+
+- Bundle URL: `https://toonlivre.net/assets/index-TTLRekre.js`
+- Saved folder: `bundle_v1795964274_index-TTLRekre_js`
+- SHA-256: `748bcd158fa0145832e5c192a7bae4861efe48799279aa47e8aeae1e7dfdc07e`
+- Bytes: `636788`
+- Previous bundle: `bundle_v1795929518_index-6nI5CN-8_js`.
+- Hash changed: yes.
+- File name changed: yes.
+- Signature mode: no static rules recognized; inspect `analysis.json` for dynamic logic.
+- Site notes: fill this section after reviewing the downloaded bundle.
 ## 2026-11-29T05:18:38.000Z — `index-6nI5CN-8.js`
 
 - Bundle URL: `https://toonlivre.net/assets/index-6nI5CN-8.js`
