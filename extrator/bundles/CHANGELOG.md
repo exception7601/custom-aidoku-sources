@@ -1,5 +1,16 @@
 # Bundle changelog
 
+## 2026-11-30T03:55:11.000Z — `index-DBHVcgAV.js`
+
+- Bundle URL: `https://toonlivre.net/assets/index-DBHVcgAV.js`
+- Saved folder: `bundle_v1796010911_index-DBHVcgAV_js`
+- SHA-256: `f0675a1079327dd1fac97d0d129e6b998899f356a58403714163d17fe4bcaf32`
+- Bytes: `636818`
+- Previous bundle: `bundle_v1795964274_index-TTLRekre_js`.
+- Hash changed: yes.
+- File name changed: yes.
+- Signature mode: no static rules recognized; inspect `analysis.json` for dynamic logic.
+- Site notes: fill this section after reviewing the downloaded bundle.
 ## 2026-11-29T14:57:54.000Z — `index-TTLRekre.js`
 
 - Bundle URL: `https://toonlivre.net/assets/index-TTLRekre.js`
