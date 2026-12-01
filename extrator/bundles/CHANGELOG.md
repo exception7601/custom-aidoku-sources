@@ -1,5 +1,16 @@
 # Bundle changelog
 
+## 2026-12-01T05:26:41.000Z — `index-BVYQvfzL.js`
+
+- Bundle URL: `https://toonlivre.net/assets/index-BVYQvfzL.js`
+- Saved folder: `bundle_v1796102801_index-BVYQvfzL_js`
+- SHA-256: `0198dd294e9bf2e98b55c6f551e52089f82db96ce754f3500b0826553dd8abe9`
+- Bytes: `637282`
+- Previous bundle: `bundle_v1796010911_index-DBHVcgAV_js`.
+- Hash changed: yes.
+- File name changed: yes.
+- Signature mode: no static rules recognized; inspect `analysis.json` for dynamic logic.
+- Site notes: fill this section after reviewing the downloaded bundle.
 ## 2026-11-30T03:55:11.000Z — `index-DBHVcgAV.js`
 
 - Bundle URL: `https://toonlivre.net/assets/index-DBHVcgAV.js`
