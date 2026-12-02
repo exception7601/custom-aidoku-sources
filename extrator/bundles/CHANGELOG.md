@@ -1,5 +1,16 @@
 # Bundle changelog
 
+## 2026-12-02T01:02:18.000Z — `index-TSPbMbep.js`
+
+- Bundle URL: `https://toonlivre.net/assets/index-TSPbMbep.js`
+- Saved folder: `bundle_v1796173338_index-TSPbMbep_js`
+- SHA-256: `c395908b9382d736fe16418cd8c291f11f2cb7cfff6a36e5040e42dc684b09a4`
+- Bytes: `643724`
+- Previous bundle: `bundle_v1796102801_index-BVYQvfzL_js`.
+- Hash changed: yes.
+- File name changed: yes.
+- Signature mode: no static rules recognized; inspect `analysis.json` for dynamic logic.
+- Site notes: fill this section after reviewing the downloaded bundle.
 ## 2026-12-01T05:26:41.000Z — `index-BVYQvfzL.js`
 
 - Bundle URL: `https://toonlivre.net/assets/index-BVYQvfzL.js`
