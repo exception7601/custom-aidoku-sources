@@ -1,5 +1,16 @@
 # Bundle changelog
 
+## 2026-12-04T21:20:45.000Z — `index-C5EgYIMK.js`
+
+- Bundle URL: `https://toonlivre.net/assets/index-C5EgYIMK.js`
+- Saved folder: `bundle_v1796419245_index-C5EgYIMK_js`
+- SHA-256: `286101556421c2df83a08d7419aaa52d6185a9be874718bd458aa3a5b8afeae1`
+- Bytes: `659635`
+- Previous bundle: `bundle_v1796388184_index-BwrTXwD0_js`.
+- Hash changed: yes.
+- File name changed: yes.
+- Signature mode: no static rules recognized; inspect `analysis.json` for dynamic logic.
+- Site notes: fill this section after reviewing the downloaded bundle.
 ## 2026-12-04T12:43:04.000Z — `index-BwrTXwD0.js`
 
 - Bundle URL: `https://toonlivre.net/assets/index-BwrTXwD0.js`
