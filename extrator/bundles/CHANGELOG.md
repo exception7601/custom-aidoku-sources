@@ -1,5 +1,16 @@
 # Bundle changelog
 
+## 2026-12-05T03:18:13.000Z — `index-DpyWDV1c.js`
+
+- Bundle URL: `https://toonlivre.net/assets/index-DpyWDV1c.js`
+- Saved folder: `bundle_v1796440693_index-DpyWDV1c_js`
+- SHA-256: `f9372fd31ffa9e374f4d2f54ec6986aa61d246b834a0411bb5ef2ed3e66ff5c4`
+- Bytes: `660351`
+- Previous bundle: `bundle_v1796419245_index-C5EgYIMK_js`.
+- Hash changed: yes.
+- File name changed: yes.
+- Signature mode: no static rules recognized; inspect `analysis.json` for dynamic logic.
+- Site notes: fill this section after reviewing the downloaded bundle.
 ## 2026-12-04T21:20:45.000Z — `index-C5EgYIMK.js`
 
 - Bundle URL: `https://toonlivre.net/assets/index-C5EgYIMK.js`
