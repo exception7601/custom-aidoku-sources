@@ -1,5 +1,16 @@
 # Bundle changelog
 
+## 2026-12-05T21:06:15.000Z — `index-LLtQa7UZ.js`
+
+- Bundle URL: `https://toonlivre.net/assets/index-LLtQa7UZ.js`
+- Saved folder: `bundle_v1796504775_index-LLtQa7UZ_js`
+- SHA-256: `88939a68afaed3302afb5cbfe9f6fa9b2d44216d74f08f47ced6e375bea72e88`
+- Bytes: `662077`
+- Previous bundle: `bundle_v1796440693_index-DpyWDV1c_js`.
+- Hash changed: yes.
+- File name changed: yes.
+- Signature mode: no static rules recognized; inspect `analysis.json` for dynamic logic.
+- Site notes: fill this section after reviewing the downloaded bundle.
 ## 2026-12-05T03:18:13.000Z — `index-DpyWDV1c.js`
 
 - Bundle URL: `https://toonlivre.net/assets/index-DpyWDV1c.js`
