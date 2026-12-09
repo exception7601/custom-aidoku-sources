@@ -1,5 +1,16 @@
 # Bundle changelog
 
+## 2026-12-09T07:35:15.000Z — `index-DEjWGkqI.js`
+
+- Bundle URL: `https://toonlivre.net/assets/index-DEjWGkqI.js`
+- Saved folder: `bundle_v1796801715_index-DEjWGkqI_js`
+- SHA-256: `9373ff3ef483b599ce4fb8f6b0942ab46efe72b6ffb9b33d82fdd54e705d44df`
+- Bytes: `662909`
+- Previous bundle: `bundle_v1796586543_index-CSm4wu_X_js`.
+- Hash changed: yes.
+- File name changed: yes.
+- Signature mode: no static rules recognized; inspect `analysis.json` for dynamic logic.
+- Site notes: fill this section after reviewing the downloaded bundle.
 ## 2026-12-06T19:49:03.000Z — `index-CSm4wu_X.js`
 
 - Bundle URL: `https://toonlivre.net/assets/index-CSm4wu_X.js`
