@@ -1,5 +1,16 @@
 # Bundle changelog
 
+## 2026-12-14T10:25:57.000Z — `index-COn5vAL7.js`
+
+- Bundle URL: `https://toonlivre.net/assets/index-COn5vAL7.js`
+- Saved folder: `bundle_v1797243957_index-COn5vAL7_js`
+- SHA-256: `24600f8a3ce9db1003ed2900422a997757e9d1abde9ff231e458234968c0582f`
+- Bytes: `662564`
+- Previous bundle: `bundle_v1796801715_index-DEjWGkqI_js`.
+- Hash changed: yes.
+- File name changed: yes.
+- Signature mode: no static rules recognized; inspect `analysis.json` for dynamic logic.
+- Site notes: fill this section after reviewing the downloaded bundle.
 ## 2026-12-09T07:35:15.000Z — `index-DEjWGkqI.js`
 
 - Bundle URL: `https://toonlivre.net/assets/index-DEjWGkqI.js`
