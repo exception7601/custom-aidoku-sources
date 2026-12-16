@@ -103,6 +103,26 @@ test("filterImageUrls keeps unique reader image URLs", async () => {
   ]);
 });
 
+test("chapterPagesFromReact validates and orders reader pages", async () => {
+  const internals = loadInternals();
+  const first = "https://img.nx-toons.xyz/manga_pages/1/001.webp";
+  const second = "https://img.nx-toons.xyz/manga_pages/1/002.webp";
+  const pages = [
+    { imageUrl: second, pageNumber: 2 },
+    { imageUrl: first, pageNumber: 1 },
+  ];
+  const image = {
+    currentSrc: first,
+    __reactFiberTest: { memoizedState: { memoizedState: pages } },
+  };
+  const document = { querySelectorAll: () => [image] };
+  const config = { chapterImageUrlHints: ["manga_pages"] };
+
+  expect(Array.from(internals.chapterPagesFromReact({ document }, config))).toEqual([first, second]);
+  pages[0].pageNumber = 3;
+  expect(Array.from(internals.chapterPagesFromReact({ document }, config))).toEqual([]);
+});
+
 test("isMangaPayloadTarget stays scoped to site and endpoint hints", async () => {
   const internals = loadInternals();
 

@@ -598,9 +598,41 @@
     }
   }
 
+  function chapterPagesFromReact(globalObject, config) {
+    const images = globalObject.document.querySelectorAll("img");
+    for (const image of images) {
+      const url = image.currentSrc || image.getAttribute("src") || "";
+      if (!matchesAnyHint(url, config.chapterImageUrlHints)) continue;
+      for (const root of reactFiberRootsFromElement(image)) {
+        let fiber = root;
+        for (let depth = 0; fiber && depth < 30; depth += 1, fiber = fiber.return) {
+          let hook = fiber.memoizedState;
+          for (let count = 0; hook && count < 100; count += 1, hook = hook.next) {
+            const pages = hook.memoizedState;
+            if (!Array.isArray(pages) || !pages.length) continue;
+            if (!pages.every((page) => page && typeof page.imageUrl === "string" &&
+                matchesAnyHint(page.imageUrl, config.chapterImageUrlHints) &&
+                Number.isInteger(page.pageNumber) && page.pageNumber > 0)) continue;
+            const sorted = pages.slice().sort((left, right) => left.pageNumber - right.pageNumber);
+            if (!sorted.every((page, index) => page.pageNumber === index + 1)) continue;
+            if (!sorted.some((page) => page.imageUrl === url)) continue;
+            const urls = filterImageUrls(sorted.map((page) => page.imageUrl), config);
+            if (urls.length === sorted.length) return urls;
+          }
+        }
+      }
+    }
+    return [];
+  }
+
   function collectChapterPagesNow(globalObject, config, debug) {
     try {
       const state = ensureState(globalObject);
+      const reactPages = chapterPagesFromReact(globalObject, config);
+      if (reactPages.length) {
+        persistChapterPagesCache(globalObject, config, debug, reactPages, "react-state");
+        return reactPages.length;
+      }
       const collected = collectDocumentImageUrls(globalObject, config);
       for (const value of collected) {
         if (typeof state.chapterPageSeen.add === "function") {
@@ -949,6 +981,7 @@
     normalizeConfig,
     matchesAnyHint,
     filterImageUrls,
+    chapterPagesFromReact,
     extractMangaPayloadCandidate,
     normalizeMangaDetailsPayload,
     isMangaPayloadTarget: (url, config) =>
