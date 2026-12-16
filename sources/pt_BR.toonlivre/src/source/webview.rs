@@ -78,7 +78,7 @@ pub(super) fn fetch_chapter_via_webview(
 		shorten_for_log(&cookie_header, 240)
 	);
 
-	load_chapter_page(&webview, chapter_url, &cookie_header)?;
+	load_chapter_page(&webview, chapter_url)?;
 	force_webview_visible_layout(&webview)?;
 	source_log!("[toonlivre] webview visibility/layout forced");
 	sync_webview_debug_state(&webview, "webview after load")?;
@@ -108,7 +108,7 @@ fn read_cached_webview_chapter(
 	parse_webview_chapter_cache(value, storage_key).map(Some)
 }
 
-fn load_chapter_page(webview: &WebView, chapter_url: &str, cookie_header: &str) -> Result<()> {
+fn load_chapter_page(webview: &WebView, chapter_url: &str) -> Result<()> {
 	let request = Request::get(chapter_url)?
 		.header(
 			"Accept",
@@ -116,8 +116,7 @@ fn load_chapter_page(webview: &WebView, chapter_url: &str, cookie_header: &str) 
 		)
 		.header("User-Agent", WEBVIEW_USER_AGENT)
 		.header("Accept-Language", ACCEPT_LANGUAGE)
-		.header("Referer", crate::BASE_URL)
-		.header("Cookie", cookie_header);
+		.header("Referer", crate::BASE_URL);
 
 	source_log!("[toonlivre] Loading chapter URL: {}", chapter_url);
 	webview.load_blocking(request).map_err(|error| {
