@@ -51,6 +51,7 @@ fn path_segment_is_noise(segment: &str) -> bool {
 		"page"
 			| "perfil"
 			| "login" | "register"
+			| "entrar"
 			| "cadastro"
 			| "bookmarks"
 			| "favoritos"

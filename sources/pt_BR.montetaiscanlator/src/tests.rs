@@ -77,6 +77,10 @@ fn helper_url_and_key_mapping() {
 			"a-divina-loja-de-mascotes-estelares/capitulo-213"
 		))
 	);
+	assert_eq!(
+		manga_key_from_url("https://montetaiscanlator.xyz/entrar/?redirect_to=%2Fperfil%2F"),
+		None
+	);
 	assert!(!is_manga_url("https://montetaiscanlator.xyz/page/2/"));
 	assert!(!is_chapter_url("https://montetaiscanlator.xyz/page/2/"));
 	assert_eq!(manga_key_from_url("https://discord.gg/cj3CVFqT6E"), None);
