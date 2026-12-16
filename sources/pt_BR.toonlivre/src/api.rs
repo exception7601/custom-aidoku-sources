@@ -206,7 +206,10 @@ fn send_request(
 		.header("Accept", "application/json, text/plain, */*")
 		.header("User-Agent", DIRECT_USER_AGENT)
 		.header("Accept-Language", ACCEPT_LANGUAGE)
-		.header("Referer", referer);
+		.header("Referer", referer)
+		.header("Sec-Fetch-Site", "same-origin")
+		.header("Sec-Fetch-Mode", "cors")
+		.header("Sec-Fetch-Dest", "empty");
 
 	if let Some(auth) = auth {
 		request.set_header(String::from("Cookie"), format!("toon_v={}", auth.session));
