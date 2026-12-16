@@ -203,7 +203,9 @@ fn send_request(
 	auth: Option<&AuthTokens>,
 ) -> Result<aidoku::imports::net::Response> {
 	let mut request = Request::get(url)?
-		.header("Accept", "application/json, text/plain, */*")
+		.header("Accept", "*/*")
+		.header("Cache-Control", "no-cache")
+		.header("Pragma", "no-cache")
 		.header("User-Agent", DIRECT_USER_AGENT)
 		.header("Accept-Language", ACCEPT_LANGUAGE)
 		.header("Referer", referer)
