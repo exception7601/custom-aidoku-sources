@@ -1,5 +1,16 @@
 # Bundle changelog
 
+## 2026-12-22T05:20:22.000Z — `index-GUg55n5s.js`
+
+- Bundle URL: `https://toonlivre.net/assets/index-GUg55n5s.js`
+- Saved folder: `bundle_v1797916822_index-GUg55n5s_js`
+- SHA-256: `b9530d13815b9802f418c273c3b9f702885696951df9cb0a17b59c7ed67657a0`
+- Bytes: `663844`
+- Previous bundle: `bundle_v1797619011_index-BN_E8KLj_js`.
+- Hash changed: yes.
+- File name changed: yes.
+- Signature mode: no static rules recognized; inspect `analysis.json` for dynamic logic.
+- Site notes: fill this section after reviewing the downloaded bundle.
 ## 2026-12-18T18:36:51.000Z — `index-BN_E8KLj.js`
 
 - Bundle URL: `https://toonlivre.net/assets/index-BN_E8KLj.js`
