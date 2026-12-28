@@ -1,5 +1,16 @@
 # Bundle changelog
 
+## 2026-12-28T09:17:03.000Z — `index-DQGSzjVV.js`
+
+- Bundle URL: `https://toonlivre.net/assets/index-DQGSzjVV.js`
+- Saved folder: `bundle_v1798449423_index-DQGSzjVV_js`
+- SHA-256: `ee184b9240d95f8f00e70bc2ea8a4a74b50858d52271c45d511963b207522cb0`
+- Bytes: `665106`
+- Previous bundle: `bundle_v1798422982_index-BIvTI83N_js`.
+- Hash changed: yes.
+- File name changed: yes.
+- Signature mode: no static rules recognized; inspect `analysis.json` for dynamic logic.
+- Site notes: fill this section after reviewing the downloaded bundle.
 ## 2026-12-28T01:56:22.000Z — `index-BIvTI83N.js`
 
 - Bundle URL: `https://toonlivre.net/assets/index-BIvTI83N.js`
