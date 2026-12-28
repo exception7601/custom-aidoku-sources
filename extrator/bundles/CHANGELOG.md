@@ -1,5 +1,16 @@
 # Bundle changelog
 
+## 2026-12-28T01:56:22.000Z — `index-BIvTI83N.js`
+
+- Bundle URL: `https://toonlivre.net/assets/index-BIvTI83N.js`
+- Saved folder: `bundle_v1798422982_index-BIvTI83N_js`
+- SHA-256: `99a3af473b06771a4764e642cf40a954e8a77e129e737fd82d8f216fcf6bee63`
+- Bytes: `665090`
+- Previous bundle: `bundle_v1798314880_index-B0g7Jyow_js`.
+- Hash changed: yes.
+- File name changed: yes.
+- Signature mode: no static rules recognized; inspect `analysis.json` for dynamic logic.
+- Site notes: fill this section after reviewing the downloaded bundle.
 ## 2026-12-26T19:54:40.000Z — `index-B0g7Jyow.js`
 
 - Bundle URL: `https://toonlivre.net/assets/index-B0g7Jyow.js`
